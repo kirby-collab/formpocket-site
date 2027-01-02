@@ -10,7 +10,16 @@
       main { max-width: 720px; margin: 0 auto; padding: 48px 20px 72px; }
       h1 { font-family: Palatino, Georgia, serif; font-size: 42px; margin-bottom: 8px; }
       a { color: #0f6e62; }
-      .card { background: #fffdf8; border: 1px solid #ddd4c6; border-radius: 16px; padding: 20px; }
+      .card { background: #fffdf8; border: 1px solid #ddd4c6; border-radius: 16px; padding: 20px; margin-top: 16px; }
+      .prices { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+      .prices a {
+        display: inline-block;
+        background: #0f6e62;
+        color: #f4fffc;
+        text-decoration: none;
+        border-radius: 10px;
+        padding: 10px 14px;
+      }
     </style>
   </head>
   <body>
@@ -27,6 +36,14 @@
           <li>Profiles and snippets stay in your browser</li>
         </ul>
         <p><a href="privacy.html">Privacy policy</a></p>
+      </div>
+      <div class="card" id="pricing">
+        <h2>Pricing</h2>
+        <p>The free plan includes unlimited fills, 3 profiles, and 10 snippets. Pro unlocks unlimited profiles and snippets, snippet variables, CSV fill, same-origin iframe fill, and encrypted backups.</p>
+        <div class="prices">
+          <a href="https://buy.polar.sh/polar_cl_1bKNyHnuSllRTyUBHTJZARznsNdKAqLCk19KJ2m44k6">$3.99/mo</a>
+          <a href="https://buy.polar.sh/polar_cl_sbV5wA0KnKZ92NkNGZRbljLq3m4DnVhMgyaKw1nF7eE">$29/yr, save 39%</a>
+        </div>
       </div>
     </main>
   </body>
